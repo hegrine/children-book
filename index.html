@@ -41,8 +41,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .seg{display:inline-flex;border:1px solid #ffffff26;border-radius:10px;overflow:hidden}
 .seg button{background:#ffffff14;border:0;height:34px;padding:0 10px;color:#f6efdc;font-size:13px;font-weight:600}
 .seg button[aria-pressed="true"]{background:#f6efdc;color:var(--green-d)}
-.tb.promptsBtn{display:none}
-body.author .tb.promptsBtn{display:inline-flex}
 /* ---------- stage & book ---------- */
 .stage{position:fixed;inset:var(--bar) 0 64px 0;display:flex;align-items:center;justify-content:center;padding:8px 24px}
 .book{
@@ -92,33 +90,8 @@ body.author .tb.promptsBtn{display:inline-flex}
 .art img{width:min(44cqw,113cqh);max-height:85cqh;object-fit:contain;border-radius:8px;display:block;cursor:zoom-in;
   box-shadow:0 2px 0 #fff inset,0 10px 24px -8px #4a321a88,0 0 0 6px #fff,0 0 0 7px #e2d3b3}
 .art .wrap{position:relative;display:inline-flex}
-.badge{position:absolute;right:10px;bottom:10px;z-index:2;border:0;border-radius:999px;padding:7px 12px;
-  background:#fff;color:var(--green-d);font:600 12px var(--sans);box-shadow:0 4px 14px #0004}
-.badge:hover{background:var(--gold)}
 .pnum{position:absolute;bottom:3.2%;left:0;right:0;text-align:center;font:600 calc(1.6cqh) var(--serif);
   color:var(--muted);letter-spacing:.15em}
-/* placeholder: reading mode */
-.ph{position:absolute;inset:6% 6% 9% 6%;border-radius:10px;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.ph.plain{background:
-   radial-gradient(circle at 30% 25%,#fff8 0,#0000 40%),
-   linear-gradient(160deg,#dfe9cf,#c3d8b0 45%,#a9c79a);
-  box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 7px #e2d3b3}
-.ph.plain .leaf{width:38%;opacity:.55}
-.ph.plain .soon{font:600 calc(1.8cqh) var(--sans);color:#2f5a3a;margin-top:10px;letter-spacing:.04em}
-/* placeholder: author mode */
-.ph.author{justify-content:flex-start;align-items:stretch;text-align:left;padding:4% 5%;
-  background:repeating-linear-gradient(45deg,#fff7e4,#fff7e4 12px,#fbefd3 12px,#fbefd3 24px);
-  border:2px dashed #d39a3a}
-.ph.author h4{margin:0 0 .4em;font:700 calc(2cqh) var(--sans);color:#9a5a12}
-.ph.author .scene{font:400 calc(1.75cqh) var(--serif);line-height:1.5;margin:0 0 .6em;flex:0 1 auto;overflow:auto}
-.ph.author details{font-size:calc(1.4cqh);color:#6b5a44;overflow:auto;flex:0 1 auto;min-height:0}
-.ph.author details summary{cursor:pointer;font-weight:600}
-.ph.author .row{display:flex;gap:8px;align-items:center;margin-top:auto;padding-top:.6em;flex-wrap:wrap}
-.file{font:600 calc(1.45cqh) ui-monospace,monospace;background:#fff;border:1px solid #e3c98f;border-radius:6px;padding:3px 7px;word-break:break-all}
-.copy{border:0;border-radius:8px;padding:7px 12px;background:var(--green);color:#fff;font:600 13px var(--sans)}
-.copy:hover{background:var(--green-d)}
-
 /* ---------- text page ---------- */
 .text{position:absolute;inset:0;padding:7% 9% 13% 10%;overflow:auto;display:flex;scrollbar-width:thin}
 .text .inner{margin:auto 0;width:100%}
@@ -146,7 +119,8 @@ body.author .tb.promptsBtn{display:inline-flex}
 .copyr{font:400 calc(1.8cqh) var(--sans);color:var(--muted);margin-top:.8em}
 .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .oval{width:72%;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 8px #fff,0 0 0 9px #e2d3b3,0 18px 30px -10px #4a321a88}
-.cover-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;cursor:zoom-in}
+.cover-art{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.cover-bg{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover;filter:blur(18px) brightness(.8)}
 .corner{position:absolute;bottom:0;width:9%;aspect-ratio:1;z-index:4;border:0;padding:0;background:transparent}
 .slot.r .corner{right:0;background:linear-gradient(135deg,#0000 50%,#e9dcc0 50%,#fff 75%);border-radius:0 0 6px 0;opacity:.0;transition:opacity .2s}
 .slot.l .corner{left:0;background:linear-gradient(225deg,#0000 50%,#e9dcc0 50%,#fff 75%);border-radius:0 0 0 6px;opacity:.0;transition:opacity .2s}
@@ -179,19 +153,9 @@ body.author .tb.promptsBtn{display:inline-flex}
 .tile .th{aspect-ratio:4/3;width:100%;object-fit:cover;background:linear-gradient(160deg,#dfe9cf,#a9c79a);display:grid;place-items:center;font-size:26px}
 .tile b{font:700 12px var(--sans);color:var(--green);padding:7px 9px 0}
 .tile span{font:400 12px/1.35 var(--serif);padding:2px 9px 0;color:#5a4936;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.plist .item{background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:12px;box-shadow:0 2px 8px #4a321a1a}
-.plist .item h3{margin:0 0 4px;font:700 15px var(--sans);color:var(--green-d);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.tag{font:600 11px var(--sans);border-radius:999px;padding:2px 8px;background:#fde3c4;color:#9a5a12}
-.tag.ok{background:#d6ecd2;color:#2f6b3f}
-.plist pre{white-space:pre-wrap;font:13px/1.5 var(--serif);margin:8px 0;background:#fbf6ea;border-radius:8px;padding:10px}
-.plist .q{font:italic 13px var(--serif);color:var(--muted);margin:0}
-.lead{font:14px/1.5 var(--sans);color:#5a4936;margin:-6px 0 16px}
 .lightbox{position:fixed;inset:0;background:#000e;z-index:45;display:none;align-items:center;justify-content:center;cursor:zoom-out;padding:2vmin}
 .lightbox.open{display:flex}
 .lightbox img{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 20px 60px #000}
-.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:#fff;color:var(--green-d);
-  padding:9px 16px;border-radius:999px;font:600 13px var(--sans);opacity:0;transition:.25s;z-index:60;pointer-events:none}
-.toast.show{opacity:1;transform:translateX(-50%)}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:30}
 
 /* ---------- narrow screens: one column ---------- */
@@ -207,14 +171,13 @@ body.author .tb.promptsBtn{display:inline-flex}
   .slot.r .page{position:relative;min-height:40vh}
   .text{position:relative;padding:22px 22px 44px}
   .center{position:relative;min-height:40vh;padding:28px 20px}
-  .art,.ph{inset:3.5%}
+  .art{inset:3.5%}
+  .slot.l:has(.cover-art){aspect-ratio:3/4}
   .art img{width:100%;max-height:none}
   .pnum{font-size:13px;bottom:12px}
   .cover-title{font-size:clamp(28px,8cqw,48px)}
   .byline{font-size:15px}.go-btn{font-size:16px}.hint{font-size:13px}
   .ded{font-size:19px}.the-end{font-size:44px}.copyr{font-size:13px}
-  .ph.author h4{font-size:15px}.ph.author .scene{font-size:13px}.ph.author details{font-size:12px}.file{font-size:11px}
-  .ph.plain .soon{font-size:14px}
   .corner{display:none}
   .top .brand{font-size:15px}
   .tb .lbl{display:none}
@@ -223,7 +186,7 @@ body.author .tb.promptsBtn{display:inline-flex}
 @media (prefers-reduced-motion:reduce){ .flipper,.fill{transition:none} .fadeIn{animation:none} }
 </style>
 </head>
-<body class="author">
+<body>
 <header class="top">
   <div class="brand" id="brand"></div>
   <button class="tb" data-act="overview" id="bOverview" aria-label="">
@@ -235,8 +198,6 @@ body.author .tb.promptsBtn{display:inline-flex}
   <div class="seg" role="group" aria-label="Language">
     <button data-act="lang" data-lang="hy">ՀԱՅ</button><button data-act="lang" data-lang="en">EN</button>
   </div>
-  <button class="tb" data-act="author" id="bAuthor" aria-pressed="true">🎨<span class="lbl" id="lAuthor"></span></button>
-  <button class="tb promptsBtn" data-act="prompts" id="bPrompts"></button>
   <button class="tb" data-act="fullscreen" id="bFs" aria-label="Fullscreen">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
   </button>
@@ -256,9 +217,7 @@ body.author .tb.promptsBtn{display:inline-flex}
 </footer>
 
 <div class="modal" id="mOverview"><div class="panel"><button class="x" data-act="close">×</button><h2 id="hOverview"></h2><div class="grid" id="grid"></div></div></div>
-<div class="modal" id="mPrompts"><div class="panel plist"><button class="x" data-act="close">×</button><h2 id="hPrompts"></h2><p class="lead" id="pLead"></p><div id="plist"></div></div></div>
 <div class="lightbox" id="lightbox"><img alt=""></div>
-<div class="toast" id="toast"></div>
 <canvas id="fx"></canvas>
 
 <script src="story.js"></script>
@@ -270,26 +229,17 @@ const UI = {
   hy:{overview:'Բովանդակություն', cover:'Շապիկ', ded:'Նվիրում', end:'Վերջ', page:'Էջ', of:'/',
       start:'Սկսել ընթերցանությունը', hint:'Թերթեք սլաքներով կամ մատի սահեցումով',
       dedication:'Բոլոր այն երեխաներին, ովքեր հավատում են, որ կախարդանքը շատ մոտ է՝ ընդամենը մեկ մատիտի սեղմում հեռու։',
-      again:'Կարդալ կրկին', soon:'Նկարը՝ շուտով', author:'Հուշումներ', prompts:'Նկարների հուշումներ',
-      missing:'Այս էջի նկարը դեռ պետք է ստեղծել', replace:'Նոր նկարի հուշում', more:'Կերպարներ և ոճ',
-      saveAs:'Պահպանել որպես', copy:'Պատճենել', copied:'Պատճենված է', copyAll:'Պատճենել բոլորը',
-      lead:'Ստեղծեք նկարը, պահպանեք այն book/images թղթապանակում նշված անունով, և գիրքը ինքնաշխատ կցուցադրի այն։ Հուշումները անգլերեն են՝ նկարներ ստեղծող ծրագրերի համար։',
-      tagNew:'նոր նկար', tagRepl:'փոխարինում', tagDone:'ավելացված է', close:'Փակել'},
+      again:'Կարդալ կրկին'},
   en:{overview:'Contents', cover:'Cover', ded:'Dedication', end:'The End', page:'Page', of:'/',
       start:'Start reading', hint:'Turn pages with the arrow keys or by swiping',
       dedication:'To every child who believes that magic is very close — just one squeeze of a pencil away.',
-      again:'Read again', soon:'Illustration coming soon', author:'Prompts', prompts:'Image prompts',
-      missing:'This page still needs an illustration', replace:'New image prompt', more:'Characters & style',
-      saveAs:'Save as', copy:'Copy', copied:'Copied', copyAll:'Copy all',
-      lead:'Generate the image, save it into the book/images folder under the given name, and the book shows it automatically.',
-      tagNew:'new image', tagRepl:'replacement', tagDone:'added', close:'Close'}
+      again:'Read again'}
 };
 const $ = id => document.getElementById(id);
 const book=$('book'), slotL=$('slotL'), slotR=$('slotR');
 const store = {get(k,d){try{const v=localStorage.getItem('tatevbook.'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},
                set(k,v){try{localStorage.setItem('tatevbook.'+k,JSON.stringify(v))}catch(e){}}};
-const S = {cur:0, lang:(new URLSearchParams(location.search).get('lang')||store.get('lang','hy')), scale:store.get('scale',1), author:store.get('author',true), anim:false};
-const newOk = {};
+const S = {cur:0, lang:(new URLSearchParams(location.search).get('lang')||store.get('lang','hy')), scale:store.get('scale',1), anim:false};
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wideMQ = matchMedia('(min-width:900px) and (min-aspect-ratio:6/5)');
 const t = k => UI[S.lang][k];
@@ -300,34 +250,15 @@ const spreads = [{type:'cover'},{type:'ded'}, ...B.pages.map(p=>({type:'story',p
 const N = spreads.length;
 const isMagic = i => spreads[i].type==='cover' || spreads[i].type==='end' || (spreads[i].p && spreads[i].p.magic);
 
-const imgFor = p => (p.newImg && newOk[p.n]) ? 'images/'+p.newImg : (p.img ? 'images/'+p.img : null);
-const thumbFor = p => (p.newImg && newOk[p.n]) ? 'images/'+p.newImg : (p.img ? 'images/thumbs/'+p.img : null);
+const imgFor = p => 'images/'+p.img;
+const thumbFor = p => 'images/thumbs/'+p.img;
 const firstLine = p => p[S.lang][0].replace(/\n/g,' ');
 
-const LEAF = `<svg class="leaf" viewBox="0 0 120 120" fill="none" stroke="#2f5a3a" stroke-width="2.5" stroke-linecap="round">
-  <path d="M60 108C60 70 60 40 60 12"/><path d="M60 30c-18-6-32-2-40 10 14 6 28 4 40-10zM60 30c18-6 32-2 40 10-14 6-28 4-40-10z" fill="#2f5a3a22"/>
-  <path d="M60 58c-20-8-36-3-46 10 16 8 32 5 46-10zM60 58c20-8 36-3 46 10-16 8-32 5-46-10z" fill="#2f5a3a22"/>
-  <path d="M60 86c-16-6-28-2-36 8 13 6 25 4 36-8zM60 86c16-6 28-2 36 8-13 6-25 4-36-8z" fill="#2f5a3a22"/></svg>`;
 const ORN = `<svg class="orn" viewBox="0 0 200 24" fill="none" stroke="#2f6b3f" stroke-width="1.6"><path d="M10 12h70M120 12h70"/>
   <path d="M100 3l3 6.5 7 1-5 4.8 1.2 7L100 19l-6.2 3.3 1.2-7-5-4.8 7-1z" fill="#e8b64c" stroke="#c99630"/></svg>`;
 
-function splitPrompt(pr){ const parts = pr.split('\n\n'); return {scene:parts[0], rest:parts.slice(1).join('\n\n')}; }
-
 function art(p){
-  const src = imgFor(p);
-  if (src){
-    const badge = (S.author && p.replacement && !newOk[p.n])
-      ? `<button class="badge" data-act="prompt" data-n="${p.n}">🎨 ${t('replace')}</button>` : '';
-    return `<figure class="art"><div class="wrap"><img src="${src}" alt="${esc(firstLine(p).slice(0,140))}" data-act="zoom" class="${p.magic?'magic':''}">${badge}</div></figure>`;
-  }
-  if (S.author){
-    const {scene,rest} = splitPrompt(p.prompt);
-    return `<div class="ph author"><h4>🎨 ${t('missing')}</h4><p class="scene">${esc(scene)}</p>
-      <details><summary>${t('more')}</summary><p>${para(rest)}</p></details>
-      <div class="row"><span>${t('saveAs')}</span><code class="file">images/${p.newImg}</code>
-      <button class="copy" data-act="copy" data-n="${p.n}">${t('copy')}</button></div></div>`;
-  }
-  return `<div class="ph plain">${LEAF}<div class="soon">${t('soon')}</div></div>`;
+  return `<figure class="art"><div class="wrap"><img src="${imgFor(p)}" alt="${esc(firstLine(p).slice(0,140))}" data-act="zoom" class="${p.magic?'magic':''}"></div></figure>`;
 }
 
 function half(i, side){
@@ -336,7 +267,7 @@ function half(i, side){
   let h = '';
   if (s.type==='cover'){
     h = side==='l'
-      ? `<img class="cover-art magic" src="images/cover.jpg" alt="" data-act="zoom">`
+      ? `<img class="cover-bg" src="images/cover.jpg" alt=""><img class="cover-art magic" src="images/cover.jpg" alt="" data-act="zoom">`
       : `<div class="center">${ORN}<h1 class="cover-title">${titleHTML()}</h1><div class="byline">${AUTHOR}</div>
          <button class="go-btn" data-act="next">${t('start')} →</button><div class="hint">${t('hint')}</div></div>`;
   } else if (s.type==='ded'){
@@ -396,7 +327,7 @@ function fit(root){
   });
 }
 let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(()=>fit(book), 120); });
-function preload(i){ const s=spreads[i]; if(s&&s.p){ const src=imgFor(s.p); if(src) new Image().src=src; } }
+function preload(i){ const s=spreads[i]; if(s&&s.p){ new Image().src=imgFor(s.p); } }
 
 function goTo(i){
   i = Math.max(0, Math.min(N-1, i));
@@ -431,15 +362,12 @@ function flip(i){
 /* ---------- chrome ---------- */
 function applyChrome(){
   document.documentElement.lang = S.lang;
-  document.body.classList.toggle('author', S.author);
   document.documentElement.style.setProperty('--scale', S.scale); fit(book);
   $('brand').textContent = B.title[S.lang];
   document.title = B.title[S.lang];
   $('lOverview').textContent = t('overview'); $('bOverview').setAttribute('aria-label', t('overview'));
-  $('lAuthor').textContent = ' '+t('author'); $('bAuthor').setAttribute('aria-pressed', S.author);
-  $('bPrompts').innerHTML = `📋<span class="lbl">${t('prompts')}</span> ${B.pages.filter(p=>p.prompt&&!newOk[p.n]).length}`;
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed', b.dataset.lang===S.lang));
-  $('hOverview').textContent = t('overview'); $('hPrompts').textContent = t('prompts'); $('pLead').textContent = t('lead');
+  $('hOverview').textContent = t('overview');
 }
 function refresh(){ applyChrome(); if (!S.anim){ render(S.cur); after(); } }
 
@@ -449,7 +377,7 @@ function closeAll(){ document.querySelectorAll('.modal.open,.lightbox.open').for
 function overview(){
   $('grid').innerHTML = spreads.map((s,i)=>{
     let th, label, txt='';
-    if (s.type==='story'){ const src=thumbFor(s.p); th = src?`<img class="th" src="${src}" alt="">`:`<div class="th">🎨</div>`;
+    if (s.type==='story'){ th = `<img class="th" src="${thumbFor(s.p)}" alt="" loading="lazy">`;
       label=`${t('page')} ${s.p.n}`; txt=esc(firstLine(s.p)); }
     else { th = s.type==='ded' ? `<div class="th">🌈</div>` : `<img class="th" src="images/thumbs/cover.jpg" alt="">`;
       label = t(s.type); txt = s.type==='cover'?esc(B.title[S.lang]):s.type==='end'?AUTHOR:''; }
@@ -457,26 +385,6 @@ function overview(){
   }).join('');
   openModal('mOverview');
 }
-function promptsList(){
-  $('plist').innerHTML = B.pages.filter(p=>p.prompt).map(p=>{
-    const tag = newOk[p.n] ? `<span class="tag ok">✓ ${t('tagDone')}</span>` : `<span class="tag">${p.replacement?t('tagRepl'):t('tagNew')}</span>`;
-    return `<div class="item"><h3>${t('page')} ${p.n} ${tag}<code class="file">images/${p.newImg}</code>
-      <button class="copy" data-act="copy" data-n="${p.n}" style="margin-left:auto">${t('copy')}</button>
-      <button class="copy" data-act="go" data-i="${p.n+1}" style="background:#8a7a68">→</button></h3>
-      <p class="q">«${esc(firstLine(p).slice(0,160))}…»</p><pre>${esc(splitPrompt(p.prompt).scene)}</pre></div>`;
-  }).join('') + `<button class="copy" data-act="copyall">${t('copyAll')}</button>`;
-  openModal('mPrompts');
-}
-function copyText(txt){
-  const ok = () => toast(t('copied'));
-  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(ok, ()=>fallback());
-  else fallback();
-  function fallback(){ const ta=document.createElement('textarea'); ta.value=txt; document.body.append(ta); ta.select();
-    try{document.execCommand('copy'); ok();}catch(e){} ta.remove(); }
-}
-let toastT; function toast(m){ const el=$('toast'); el.textContent=m; el.classList.add('show'); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove('show'),1600); }
-const pageByN = n => B.pages.find(p=>p.n===+n);
-
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-act]');
   if (!el){ if (e.target.classList.contains('modal')) closeAll(); return; }
@@ -486,17 +394,11 @@ document.addEventListener('click', e => {
   else if (a==='restart') goTo(0);
   else if (a==='go'){ closeAll(); const i=+el.dataset.i; if (i!==S.cur){ S.cur=i; render(i,true); after(); } }
   else if (a==='overview') overview();
-  else if (a==='prompts') promptsList();
   else if (a==='close') closeAll();
   else if (a==='smaller'||a==='bigger'){ const steps=[.85,1,1.15,1.3,1.45]; let k=steps.indexOf(S.scale); if(k<0)k=1;
     k=Math.max(0,Math.min(steps.length-1,k+(a==='bigger'?1:-1))); S.scale=steps[k]; store.set('scale',S.scale); applyChrome(); }
   else if (a==='lang'){ S.lang=el.dataset.lang; store.set('lang',S.lang); refresh(); }
-  else if (a==='author'){ S.author=!S.author; store.set('author',S.author); refresh(); }
   else if (a==='fullscreen'){ document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); }
-  else if (a==='copy'){ copyText(pageByN(el.dataset.n).prompt); }
-  else if (a==='copyall'){ copyText(B.pages.filter(p=>p.prompt&&!newOk[p.n]).map(p=>`### ${t('page')} ${p.n} → images/${p.newImg}\n${p.prompt}`).join('\n\n')); }
-  else if (a==='prompt'){ promptsList(); const n=el.dataset.n; setTimeout(()=>{ const items=[...document.querySelectorAll('#plist .item')];
-    const it=items.find(x=>x.querySelector(`[data-n="${n}"]`)); it&&it.scrollIntoView({block:'center'}); it&&(it.style.outline='3px solid #e8b64c'); },30); }
   else if (a==='zoom'){ const lb=$('lightbox'); lb.querySelector('img').src=el.currentSrc||el.src; lb.classList.add('open'); }
 });
 $('lightbox').addEventListener('click', ()=>$('lightbox').classList.remove('open'));
@@ -538,11 +440,6 @@ function burst(el,n){ if(reduce||!el) return; const r=el.getBoundingClientRect()
 let lastT=0;
 document.addEventListener('pointermove', e => { if(reduce) return; const m=e.target.closest&&e.target.closest('.magic');
   if(!m) return; const now=performance.now(); if(now-lastT<28) return; lastT=now; spawn(e.clientX,e.clientY,2,.6); });
-
-/* ---------- new images dropped into images/ ---------- */
-B.pages.forEach(p => { if(!p.newImg) return; const im=new Image();
-  im.onload = () => { newOk[p.n]=true; applyChrome(); const s=spreads[S.cur]; if(s.p&&s.p.n===p.n&&!S.anim) render(S.cur); };
-  im.src = 'images/'+p.newImg; });
 
 /* ---------- start ---------- */
 const hm = location.hash.match(/^#(\d+)$/);

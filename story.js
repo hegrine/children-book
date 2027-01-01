@@ -9,9 +9,6 @@ window.BOOK = {
    "n": 1,
    "slug": "camp",
    "img": "01-camp.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "«Մանուշակ» ամառային ճամբարի օրերն ավարտին էին մոտենում։ Օրը սկսվեց սովորականի պես. շեփորի ձայնը արթնացրեց ճամբարականներին և ջոկատավարը իր խռպոտ ձայնով կանչեց լվացվելու ու մարզանքի պատրաստվելու։ Ճամբարի վերջին ժամերին յուրաքանչյուրը զբաղված էր իր սիրելի գործով։",
@@ -26,9 +23,6 @@ window.BOOK = {
    "n": 2,
    "slug": "chuto-room",
    "img": "02-chuto-room.jpg",
-   "newImg": "new-02-chuto-room.jpg",
-   "prompt": "Tatev at home in her cosy bedroom, sitting on her bed and playing with Chuto — a small yellowish parrot perched on her finger, beak open as if speaking in a human voice; Tatev looking amazed. On the bed: her notebook decorated with a little parrot picture and a pencil with the name 'Ճուտո' engraved on it.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": true,
    "magic": false,
    "hy": [
     "Տաթևի մատիտին փորագրված էր իր սիրելի ընտանի կենդանու՝ Ճուտոյի անունը։ Նրա գրառումների գրքույկը նույնպես զարդավորված էր փոքրիկ թութակի պատկերով։ Տաթևն ու Ճուտոն անբաժան ընկերներ էին։ Մի անգամ, երբ Տաթևը խաղում էր Ճուտոյի հետ, թութակը հանկարծ խոսեց մարդկային լեզվով ու պատասխանեց նրան։ Այդ պահից Տաթևը համոզված էր, որ Ճուտոն կախարդական ուժ ունի։",
@@ -43,18 +37,15 @@ window.BOOK = {
    "n": 3,
    "slug": "chuto-magic",
    "img": "03-chuto-magic.jpg",
-   "newImg": "new-03-chuto-magic.jpg",
-   "prompt": "The 'Manushak' summer camp on a sunny day. Under a mulberry tree, the small yellowish parrot Chuto shrieks from a branch. Tatev, in white-and-pink clothes, squeezes her pencil as a swirl of sparkling rainbow-coloured stars and soft magical mist wraps around her like a veil.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": true,
    "magic": true,
    "hy": [
-    "Արեգակի ճառագայթները սահում էին Տաթևի սպիտակ-վարդագույն հագուստի վրայով, իսկ մեղմ քամին շոյում էր ոսկեգույն երկար խոպոպները։ Օրը խոստանում էր լինել հրաշալի։",
+    "Արեգակի ճառագայթները սահում էին Տաթևի սպիտակ-վարդագույն հագուստի վրայով, իսկ մեղմ քամին շոյում էր շիկակարմիր երկար խոպոպները։ Օրը խոստանում էր լինել հրաշալի։",
     "Հանկարծ Տաթևը թթենու ծառից լսեց «ջունգլի» բառը՝ Ճուտոյի ձայնով։ Նա զարմացած բացականչեց.\n— Ճուտո, դո՞ւ ես։",
     "Թութակը արձակեց սուր ճիչ։",
     "Տաթևը բնազդաբար սեղմեց մատիտը, և նույն վայրկյանին աչքերի առաջ փայլեցին ծիածանի գունեղ ու շողացող աստղիկներ։ Մշուշը նրան փաթաթեց մեղմ ու կախարդական շղարշի պես, և մի ակնթարթում Տաթևը հայտնվեց Բրազիլիայի խիտ ու անանցանելի անտառներում։"
    ],
    "en": [
-    "The sun’s rays slid over Tatev’s white-and-pink clothes, and a gentle breeze stroked her long golden curls. The day promised to be wonderful.",
+    "The sun’s rays slid over Tatev’s white-and-pink clothes, and a gentle breeze stroked her long auburn curls. The day promised to be wonderful.",
     "Suddenly, from the mulberry tree, Tatev heard the word “jungle” — in Chuto’s voice. Surprised, she exclaimed:\n“Chuto, is that you?”",
     "The parrot let out a sharp shriek.",
     "Instinctively, Tatev squeezed her pencil, and in that very second colourful, sparkling rainbow stars flashed before her eyes. A mist wrapped around her like a soft, magical veil, and in an instant Tatev found herself in the dense, impenetrable forests of Brazil."
@@ -64,9 +55,6 @@ window.BOOK = {
    "n": 4,
    "slug": "arrival",
    "img": "04-arrival.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Տերևաշատ խոնավ գետինը ու ջունգլիների խիտ հոտը նրան ուշքի բերեցին։ Շուրջը նայելով՝ Տաթևը տեսավ իր ընկերներին «Արծիվներ» ջոկատից և Քուչիին՝ իրենց բակի շանը։ Քուչին լպստեց ամեն առավոտ իրեն կերակրող ձեռքերը, ինչը սթափեցրեց Տաթևին, և նա անմիջապես գիտակցեց, որ մենակ չէ։",
@@ -83,9 +71,6 @@ window.BOOK = {
    "n": 5,
    "slug": "no-signal",
    "img": "05-no-signal.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Շփոթված երեխաները չէին հասկանում, թե որտեղ են գտնվում, բայց հստակ գիտակցում էին, որ հրաշագործ ուժը չէր բաժանել նրանց, և դա առաջին սրտապնդող ազդակն էր։ Բարեբախտաբար, կախարդանքը ազդել էր նաև ուսապարկերի վրա։ Բոլորը սլացան դեպի փափագելի սմարթֆոնները, բայց չարաբաստիկ կապը անհետացել էր։"
@@ -98,9 +83,6 @@ window.BOOK = {
    "n": 6,
    "slug": "search-party",
    "img": "06-search-party.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Մինչդեռ երեխաները փորձում էին կապ հաստատել, ճամբարում առաջացած խառնաշփոթը ոտքի էր հանել ողջ շրջանը։ Ոստիկանները, որսորդները և շրջակա գյուղի բնակիչները խմբեր էին կազմել՝ որոնելու խորհրդավոր կերպով անհետացած երեխաներին։"
@@ -113,9 +95,6 @@ window.BOOK = {
    "n": 7,
    "slug": "bonfire-memory",
    "img": "07-bonfire-memory.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Շուրջը նայելով՝ երեխաները կամաց-կամաց սկսեցին մտածել, թե ինչպես դուրս գալ իրավիճակից։ Տաթևը առաջարկեց ուսումնասիրել շրջակայքը։ Նրանք բաժանվեցին փոքր խմբերի՝ տարբեր ուղղություններով գնալու համար, բայց խոստացան շուտ վերադառնալ և միմյանց տեսադաշտից չկորցնել։",
@@ -134,9 +113,6 @@ window.BOOK = {
    "n": 8,
    "slug": "setting-off",
    "img": "08-setting-off.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Խիտ ծառերի տակ օդը սառն ու խոնավ էր՝ լցված միջատների, թռչունների ու տարբեր գազանների զազրելի ձայներով:",
@@ -157,9 +133,6 @@ window.BOOK = {
    "n": 9,
    "slug": "dark-forest",
    "img": "09-dark-forest.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "— Եկեք ճյուղեր կոտրենք ընթացքի ուղղությամբ, — առաջարկեց Լևոնը, — գուցե մեկը նկատի։",
@@ -175,10 +148,7 @@ window.BOOK = {
   {
    "n": 10,
    "slug": "clearing",
-   "img": null,
-   "newImg": "10-clearing.jpg",
-   "prompt": "A sunny open clearing in the jungle: sun rays stream through sparse treetops. Seven tired children sprawl on the green grass, using their backpacks as pillows, eating cookies and drinking juice; Kuchi lies beside them. Levon and Giruk are getting up to go exploring.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "10-clearing.jpg",
    "magic": false,
    "hy": [
     "Երկար ու ձիգ թափառանքը հոգնեցրել էր խմբին։ Վերջապես նրանք հասան մի բաց տարածքի, որտեղ ծառերի նոսր սաղարթների միջով արևի շողերը ազատ սահում էին ու տաքությամբ շոյում գետինը։",
@@ -200,10 +170,7 @@ window.BOOK = {
   {
    "n": 11,
    "slug": "giruk-runs",
-   "img": null,
-   "newImg": "11-giruk-runs.jpg",
-   "prompt": "Chubby Giruk comes running out of the jungle, panting and shouting, pointing back with his thick hand towards the edge of a steep, thorny ravine. The other children and Kuchi jump up in alarm, leaving their backpacks on the grass; Dani tries to climb down the slope through tall grass and thorny bushes.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "11-giruk-runs.jpg",
    "magic": false,
    "hy": [
     "Մի քանի րոպե անց երթադադարը վայելողները լսեցին խուլ ձայն։ Քուչին թռավ ու սրեց ականջները։ Հեռվից հևալով վազում էր Գիրուկը և գոռում.",
@@ -226,9 +193,6 @@ window.BOOK = {
    "n": 12,
    "slug": "ravine",
    "img": "12-ravine.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "— Արագ, կապե՛նք լիանաների ցողունները իրար, — ասաց Տաթևը։",
@@ -255,9 +219,6 @@ window.BOOK = {
    "n": 13,
    "slug": "tadpoles",
    "img": "13-tadpoles.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "— Հե՜յ, եկե՛ք մեր երգը երգենք, — առաջարկեց Տաթևը՝ մարտական ոգին բարձր պահելու համար։",
@@ -284,9 +245,6 @@ window.BOOK = {
    "n": 14,
    "slug": "night",
    "img": "14-night.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Մայրամուտի խաղաղ լույսը և անտառի հանդարտ դեմքը հիշեցրին, թե որքան էին բոլորը հոգնած։",
@@ -306,10 +264,7 @@ window.BOOK = {
   {
    "n": 15,
    "slug": "river-bend",
-   "img": null,
-   "newImg": "15-river-bend.jpg",
-   "prompt": "Morning. The jungle thins out into open land dotted with small lakes. In the distance a wide river bend glitters. The children run towards it; Tatev walks in front with a thoughtful, worried face, small dreamy thought-clouds above her showing swamps and her parents searching.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "15-river-bend.jpg",
    "magic": false,
    "hy": [
     "Անտառը սկսեց կամաց-կամաց նոսրանալ՝ ազատ արձակելով և թույլ տալով շունչ քաշել։ Հաճախ հանդիպող լճակները այլևս չէին դանդաղեցնում երթը, այլ հակառակը՝ ստիպում էին ավելի արագ քայլել։",
@@ -328,9 +283,6 @@ window.BOOK = {
    "n": 16,
    "slug": "hedgehog",
    "img": "16-hedgehog.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Այդ խառնաշփոթ մտքերը ընդհատեց Քուչիի համառ հաչոցը։ Նա նկատել էր թփերի մեջ ոզնու և փորձում էր հեռու քշել նրան։",
@@ -348,10 +300,7 @@ window.BOOK = {
   {
    "n": 17,
    "slug": "hill",
-   "img": null,
-   "newImg": "17-hill.jpg",
-   "prompt": "The children sit in a circle a little away from the bank of a wide, roaring river, talking things over. Across the river, above the treetops, the green top of a hill rises. Levon and Dani point at the hill at the same time.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "17-hill.jpg",
    "magic": false,
    "hy": [
     "Մյուս ափի ուղղությամբ, ծառերի սաղարթներից վերև, երևաց մի բլրի գագաթ։",
@@ -369,10 +318,7 @@ window.BOOK = {
   {
    "n": 18,
    "slug": "lifering",
-   "img": null,
-   "newImg": "18-lifering.jpg",
-   "prompt": "On the riverbank the children work together: they pour juice into one shared bottle, tie empty plastic bottles together with shoelaces into a little life ring for Kuchi, and knot liana stems and old bits of rope into one long strong rope. Kuchi watches curiously.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "18-lifering.jpg",
    "magic": false,
    "hy": [
     "Տաթևը առաջարկեց․\n— Յուրաքանչյուրը մեկ կում թող խմի, մնացած հյութը լցնենք ընդհանուր շշի մեջ։",
@@ -389,9 +335,6 @@ window.BOOK = {
    "n": 19,
    "slug": "river-crossing",
    "img": "19-river-crossing.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Երեխաները շարժվեցին գետի այն կողմը, որտեղ հոսանքը մի փոքր ավելի թույլ էր։ Տաթևը, ապահովության համար պարանն ուսերին փաթաթած, զգուշորեն մտավ ջուրը և սկսեց լողալ դեպի մյուս ափը։",
@@ -411,10 +354,7 @@ window.BOOK = {
   {
    "n": 20,
    "slug": "rest-after-river",
-   "img": null,
-   "newImg": "20-rest-after-river.jpg",
-   "prompt": "On the far bank of the river, bright sunny day: the happy children lie stretched out on soft green grass, laughing; Kuchi rolls playfully on his back. Around them: little swamps and narrow streams; ahead, a fir grove and a hill.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "20-rest-after-river.jpg",
    "magic": false,
    "hy": [
     "Վերջապես բոլորը անխոչընդոտ անցան գետը։ Քուչին հպարտ վազում էր առաջ։ Նա առանց կանգ առնելու շրջանցում էր փոքր ճահիճները, ցատկում նեղ առվակների վրայով, իսկ հետո խաղալով գլորվեց փափուկ խոտի վրա։",
@@ -433,9 +373,6 @@ window.BOOK = {
    "n": 21,
    "slug": "old-campfire",
    "img": "21-old-campfire.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Սակավաթիվ ծառերով հատված անցնելիս Լևոնը նկատեց հողի վրա այրված խարույկատեղ՝ մարդու ներկայության ակնհայտ նշան։",
@@ -451,10 +388,7 @@ window.BOOK = {
   {
    "n": 22,
    "slug": "pendant",
-   "img": null,
-   "newImg": "22-pendant.jpg",
-   "prompt": "Ground-level close-up in a fir grove: a rusty, coin-sized round pendant on a blue silicone strap rolls out from under Giruk's sneaker. Behind it, in soft focus, the excited faces of the children leaning in.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "22-pendant.jpg",
    "magic": false,
    "hy": [
     "Այդ պահին Գիրուկի ոտքի տակից դուրս գլորվեց ժանգոտ, մանրադրամի չափի կախազարդ՝ կապույտ սիլիկոնե ժապավենով։",
@@ -469,9 +403,6 @@ window.BOOK = {
    "n": 23,
    "slug": "chuto-lands",
    "img": "23-chuto-lands.jpg",
-   "newImg": "new-23-chuto-lands.jpg",
-   "prompt": "In the jungle: Kuchi barks at thick bushes, a red squirrel leaps swiftly across the branches, and a flock of colourful parrots rises screeching from the treetops. A small yellowish parrot — Chuto — lands right on Tatev's head. Dani points and shouts with joy; the other children look up amazed.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": true,
    "magic": false,
    "hy": [
     "Հանկարծ Քուչին ուժգին հաչեց և վազեց խիտ թփերի ու մացառոտ ծառերի կողմը։ Տերևների անսպասելի խշխշոցից երեխաները իրար հետևից կուչ եկան և դեռ չէին էլ հասցրել վախենալ, երբ նկատեցին կարմիր սկյուռիկի սրընթաց ցատկը ճյուղերի վրայով։",
@@ -487,10 +418,7 @@ window.BOOK = {
   {
    "n": 24,
    "slug": "birthday",
-   "img": null,
-   "newImg": "24-birthday.jpg",
-   "prompt": "A warm, dreamy flashback with a soft vignette: Tatev's birthday party in her cosy room, balloons and a cake. The small yellowish parrot Chuto flies freely around the room while the children of the squad wait their turn, shoulders raised, hoping he will land on them.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "24-birthday.jpg",
    "magic": false,
    "hy": [
     "Այդ պահին բոլոր վախերը փարատվեցին։ Ամբողջ ջոկատը ճանաչում էր Ճուտոյին. ընկերները եղել էին Տաթևի տանը նրա ծննդյան օրը։ Թութակը ազատ թռչում էր սենյակում, և բոլորը հերթով սպասում էին, որ Ճուտոն նստի իրենց ուսի վրա։"
@@ -503,9 +431,6 @@ window.BOOK = {
    "n": 25,
    "slug": "chuto-flies-away",
    "img": "25-chuto-flies-away.jpg",
-   "newImg": "new-25-chuto-flies-away.jpg",
-   "prompt": "At the edge of the jungle, the outlines of camp buildings in the distance. The children squeal with joy. The small yellowish parrot Chuto, frightened, feathers standing on end, puffs up and grows bigger, shrieks and flies off into the forest, leaving a trail of rainbow-coloured stars behind him.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": true,
    "magic": true,
    "hy": [
     "Բարձր տրամադրությամբ երեխաները շարունակեցին իրենց ճանապարհը անտառով, որը այլևս նրանց չէր թվում անանցանելի։",
@@ -523,10 +448,7 @@ window.BOOK = {
   {
    "n": 26,
    "slug": "back-at-camp",
-   "img": null,
-   "newImg": "26-back-at-camp.jpg",
-   "prompt": "Tatev, eyes just opened, stands in the middle of the 'Մանուշակ' summer camp among wooden cabins, holding her backpack and blinking in confusion. The 'Eagles' squad waits by the road; cars approach in the distance. Calm, ethereal afternoon light.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "26-back-at-camp.jpg",
    "magic": false,
    "hy": [
     "Տաթևը փակեց աչքերը։",
@@ -547,9 +469,6 @@ window.BOOK = {
    "n": 27,
    "slug": "mother-hug",
    "img": "27-mother-hug.jpg",
-   "newImg": null,
-   "prompt": null,
-   "replacement": false,
    "magic": false,
    "hy": [
     "Հանկարծ մի շատ ծանոթ ձայն.\n— Տա՛թ, այստեղ եմ…",
@@ -565,10 +484,7 @@ window.BOOK = {
   {
    "n": 28,
    "slug": "final",
-   "img": null,
-   "newImg": "28-final.jpg",
-   "prompt": "Tatev looks up and turns towards her family at the camp; a faint, almost invisible rainbow-coloured sparkle slides over her hair. In the foreground, the same rusty round pendant on a blue silicone strap hangs from Levon's backpack. Quiet, warm, magical ending.\n\nWarm, richly detailed children's picture-book illustration, hand-painted digital style, soft natural light, lush greenery, landscape 4:3, same style as the rest of the book.\n\nCharacters (keep consistent): TATEV — 9-year-old girl, big brown eyes, long curly reddish-brown hair, straw sun hat with a blue band, white T-shirt, pink trousers, teal backpack. KUCHI — fluffy golden-yellow dog with floppy ears. CHUTO — a SMALL YELLOWISH parrot (budgie-sized, lemon-yellow with a light green tint). GIRUK — chubby boy in a yellow-and-orange striped T-shirt. DANI — deeply tanned, dark-haired athletic boy. The rest of the 'Eagles' squad: Levon, Karina, Elen (seven children in total, about 9–10 years old).",
-   "replacement": false,
+   "img": "28-final.jpg",
    "magic": true,
    "hy": [
     "Տաթևը մի ակնթարթով բարձրացրեց հայացքը — և տեսավ։ Լևոնի ուսապարկից կախված էր նույն ժանգոտ, կլոր կախազարդը՝ կապույտ սիլիկոնե ժապավենով։ Խաղաղ, աննկատ, բայց իրական։",
