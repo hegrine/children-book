@@ -114,7 +114,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .go-btn:hover{transform:translateY(-2px);background:var(--green-d)}
 .go-btn.ghost{background:transparent;color:var(--green);box-shadow:inset 0 0 0 2px var(--green)}
 .hint{margin-top:1.4em;font:400 calc(1.7cqh) var(--sans);color:var(--muted)}
-.ded{font:italic 400 calc(3.2cqh) var(--serif);line-height:1.6;max-width:80%;color:#5a4936}
+.ded{font:italic 400 calc(3.2cqh) var(--serif);line-height:1.6;max-width:80%;color:#5a4936;text-wrap:balance}
 .the-end{font:800 calc(9cqh) var(--serif);color:var(--green-d);margin:0}
 .copyr{font:400 calc(1.8cqh) var(--sans);color:var(--muted);margin-top:.8em}
 .btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
@@ -228,11 +228,11 @@ const AUTHOR = 'Գրիգորյաններ և Co.';
 const UI = {
   hy:{overview:'Բովանդակություն', cover:'Շապիկ', ded:'Նվիրում', end:'Վերջ', page:'Էջ', of:'/',
       start:'Սկսել ընթերցանությունը', hint:'Թերթեք սլաքներով կամ մատի սահեցումով',
-      dedication:'Բոլոր այն երեխաներին, ովքեր հավատում են, որ կախարդանքը շատ մոտ է՝ ընդամենը մեկ մատիտի սեղմում հեռու։',
+      dedication:'Բոլոր երեխաներին, ովքեր հավատում են կախարդանքին։<br>Երբեմն այն թաքնված է մի սովորական մատիտի մեջ։',
       again:'Կարդալ կրկին'},
   en:{overview:'Contents', cover:'Cover', ded:'Dedication', end:'The End', page:'Page', of:'/',
       start:'Start reading', hint:'Turn pages with the arrow keys or by swiping',
-      dedication:'To every child who believes that magic is very close — just one squeeze of a pencil away.',
+      dedication:'To all children who believe in magic.<br>Sometimes it hides in an ordinary pencil.',
       again:'Read again'}
 };
 const $ = id => document.getElementById(id);
