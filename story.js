@@ -73,10 +73,14 @@ window.BOOK = {
    "img": "05-no-signal.jpg",
    "magic": false,
    "hy": [
-    "Շփոթված երեխաները չէին հասկանում, թե որտեղ են գտնվում, բայց հստակ գիտակցում էին, որ հրաշագործ ուժը չէր բաժանել նրանց, և դա առաջին սրտապնդող ազդակն էր։ Բարեբախտաբար, կախարդանքը ազդել էր նաև ուսապարկերի վրա։ Բոլորը սլացան դեպի փափագելի սմարթֆոնները, բայց չարաբաստիկ կապը անհետացել էր։"
+    "Շփոթված երեխաները չէին հասկանում, թե որտեղ են գտնվում, բայց հստակ գիտակցում էին, որ հրաշագործ ուժը չէր բաժանել նրանց, և դա առաջին սրտապնդող ազդակն էր։ Բարեբախտաբար, կախարդանքը ազդել էր նաև ուսապարկերի վրա։ Բոլորը սլացան դեպի փափագելի սմարթֆոնները, բայց չարաբաստիկ կապը անհետացել էր։",
+    "Շուրջը նայելով՝ երեխաները կամաց-կամաց սկսեցին մտածել, թե ինչպես դուրս գալ իրավիճակից։ Տաթևը առաջարկեց ուսումնասիրել շրջակայքը։ Նրանք բաժանվեցին փոքր խմբերի՝ տարբեր ուղղություններով գնալու համար, բայց խոստացան շուտ վերադառնալ և միմյանց տեսադաշտից չկորցնել։",
+    "Շուտով պարզեցին, որ գտնվում են խիտ ու վայրի անտառում։ Ճամբարի խաղերի շնորհիվ նրանք արդեն սովոր էին թիմային աշխատանքին և ճարպկությանը։"
    ],
    "en": [
-    "The bewildered children did not understand where they were, but they knew for certain that the magic had not separated them, and that was the first encouraging sign. Luckily, the magic had worked on their backpacks too. Everyone rushed for their precious smartphones, but the wretched signal had vanished."
+    "The bewildered children did not understand where they were, but they knew for certain that the magic had not separated them, and that was the first encouraging sign. Luckily, the magic had worked on their backpacks too. Everyone rushed for their precious smartphones, but the wretched signal had vanished.",
+    "Looking around, the children slowly began to think about how to get out of this situation. Tatev suggested exploring the surroundings. They split into small groups to go in different directions, but promised to come back soon and not to lose sight of each other.",
+    "They soon found out that they were in a dense, wild forest. Thanks to the camp games, they were already used to teamwork and quick thinking."
    ]
   },
   {
@@ -97,16 +101,18 @@ window.BOOK = {
    "img": "07-bonfire-memory.jpg",
    "magic": false,
    "hy": [
-    "Շուրջը նայելով՝ երեխաները կամաց-կամաց սկսեցին մտածել, թե ինչպես դուրս գալ իրավիճակից։ Տաթևը առաջարկեց ուսումնասիրել շրջակայքը։ Նրանք բաժանվեցին փոքր խմբերի՝ տարբեր ուղղություններով գնալու համար, բայց խոստացան շուտ վերադառնալ և միմյանց տեսադաշտից չկորցնել։",
-    "Շուտով պարզեցին, որ գտնվում են խիտ ու վայրի անտառում։ Ճամբարի խաղերի շնորհիվ նրանք արդեն սովոր էին թիմային աշխատանքին և ճարպկությանը։",
     "Դանին՝ ջոկատի լավագույն ֆուտբոլիստը, հիշեց, թե ինչպես նախորդ երեկո նրանք խարույկ էին վառել և քոչարի բռնել։",
-    "— Եկեք խարույկ վառենք, — առաջարկեց նա։ — Այդպես ավելի արագ կգտնեն մեզ։\n— Կգտնեն ոչ թե մարդիկ, այլ գիշատիչները, — ունքերը կիտած հակադարձեց Կարինան։"
+    "— Եկեք խարույկ վառենք, — առաջարկեց նա։ — Այդպես ավելի արագ կգտնեն մեզ։\n— Կգտնեն ոչ թե մարդիկ, այլ գիշատիչները, — ունքերը կիտած հակադարձեց Կարինան։",
+    "Խիտ ծառերի տակ օդը սառն ու խոնավ էր՝ լցված միջատների, թռչունների ու տարբեր գազանների զազրելի ձայներով:",
+    "Բուռն քննարկումից հետո բոլորը համաձայնեցին Տաթևի խելամիտ առաջարկին.",
+    "— Եկե՛ք նախ փնտրենք անտառից դուրս գալու ճանապարհը, իսկ խարույկ վառենք միայն հանգստի ժամանակ, — ասաց նա։\n— Դե՛ արագ գնանք, — շտապեցրեց Էլենը։ — Եթե հանկարծ բվի ձայն լսեմ, հաստատ կաթված կստանամ։"
    ],
    "en": [
-    "Looking around, the children slowly began to think about how to get out of this situation. Tatev suggested exploring the surroundings. They split into small groups to go in different directions, but promised to come back soon and not to lose sight of each other.",
-    "They soon found out that they were in a dense, wild forest. Thanks to the camp games, they were already used to teamwork and quick thinking.",
     "Dani, the squad’s best footballer, remembered how the evening before they had lit a bonfire and danced the kochari.",
-    "“Let’s light a fire,” he suggested. “That way they’ll find us faster.”\n“It won’t be people who find us, it’ll be predators,” Karina objected, frowning."
+    "“Let’s light a fire,” he suggested. “That way they’ll find us faster.”\n“It won’t be people who find us, it’ll be predators,” Karina objected, frowning.",
+    "Under the dense trees the air was cold and damp, filled with the eerie sounds of insects, birds and all kinds of beasts.",
+    "After a heated discussion, everyone agreed to Tatev’s sensible suggestion.",
+    "“Let’s first look for a way out of the forest, and light a fire only when we rest,” she said.\n“Come on, let’s go quickly,” Elen urged. “If I suddenly hear an owl, I’ll definitely have a heart attack.”"
    ]
   },
   {
@@ -115,18 +121,14 @@ window.BOOK = {
    "img": "08-setting-off.jpg",
    "magic": false,
    "hy": [
-    "Խիտ ծառերի տակ օդը սառն ու խոնավ էր՝ լցված միջատների, թռչունների ու տարբեր գազանների զազրելի ձայներով:",
-    "Բուռն քննարկումից հետո բոլորը համաձայնեցին Տաթևի խելամիտ առաջարկին.",
-    "— Եկե՛ք նախ փնտրենք անտառից դուրս գալու ճանապարհը, իսկ խարույկ վառենք միայն հանգստի ժամանակ, — ասաց նա։\n— Դե՛ արագ գնանք, — շտապեցրեց Էլենը։ — Եթե հանկարծ բվի ձայն լսեմ, հաստատ կաթված կստանամ։",
     "Ողջ ուժով թաքցնելով իրենց վախը՝ յոթ հոգանոց խումբը շարժվեց՝ զինված ձեռնափայտերով, որոնք տղաները կոտրել էին ծառերից: Նրանք պայմանավորվել էին, որ մինչ ծնողները գան, պետք է անպայման վերադարձած լինեն ճամբար։",
-    "— Պատկերացնու՞մ եք, թե ինչ կլինի, եթե մեր ծնողները երեկոյան մեզ չգտնեն։ Միայն մտածելն արդեն սոսկալի է — կխելագարվեն, — աչքերը կկոցելով շարքի մեջտեղից ասաց ջոկատի ամենագեր տղան։ Նրան իսկական անունով չէին կանչում, նույնիսկ մոռացել էին անունը։ Բոլորի կանչին նա արձագանքում էր Գիրուկ անվամբ։"
+    "— Պատկերացնու՞մ եք, թե ինչ կլինի, եթե մեր ծնողները երեկոյան մեզ չգտնեն։ Միայն մտածելն արդեն սոսկալի է — կխելագարվեն, — աչքերը կկոցելով շարքի մեջտեղից ասաց ջոկատի ամենագեր տղան։ Նրան իսկական անունով չէին կանչում, նույնիսկ մոռացել էին անունը։ Բոլորի կանչին նա արձագանքում էր Գիրուկ անվամբ։",
+    "— Եկեք ճյուղեր կոտրենք ընթացքի ուղղությամբ, — առաջարկեց Լևոնը, — գուցե մեկը նկատի։"
    ],
    "en": [
-    "Under the dense trees the air was cold and damp, filled with the eerie sounds of insects, birds and all kinds of beasts.",
-    "After a heated discussion, everyone agreed to Tatev’s sensible suggestion.",
-    "“Let’s first look for a way out of the forest, and light a fire only when we rest,” she said.\n“Come on, let’s go quickly,” Elen urged. “If I suddenly hear an owl, I’ll definitely have a heart attack.”",
     "Hiding their fear with all their might, the group of seven set off, armed with walking sticks the boys had broken off the trees. They had agreed that they absolutely had to be back at camp before their parents arrived.",
-    "“Can you imagine what will happen if our parents can’t find us this evening? Just thinking about it is terrifying — they’ll go crazy,” said the chubbiest boy in the squad from the middle of the line, squinting. Nobody called him by his real name; they had even forgotten it. He answered to everyone by the name Giruk."
+    "“Can you imagine what will happen if our parents can’t find us this evening? Just thinking about it is terrifying — they’ll go crazy,” said the chubbiest boy in the squad from the middle of the line, squinting. Nobody called him by his real name; they had even forgotten it. He answered to everyone by the name Giruk.",
+    "“Let’s break branches along the way,” Levon suggested. “Maybe someone will notice.”"
    ]
   },
   {
@@ -135,14 +137,14 @@ window.BOOK = {
    "img": "09-dark-forest.jpg",
    "magic": false,
    "hy": [
-    "— Եկեք ճյուղեր կոտրենք ընթացքի ուղղությամբ, — առաջարկեց Լևոնը, — գուցե մեկը նկատի։",
     "Անծանոթ անտառի ձայները սարսափեցնում էին։ Լույսը ծառերի փարթամ սաղարթների արանքով ներքև չէր հասնում։ Կռացած հազարամյա ծառերի ճյուղերը և հողից դուրս ելած արմատները խիստ դժվարացնում էին խմբի առաջընթացը։ Մանր հյուսված սարդոստայնները և ծառերից փաթաթված լիանաների ցանցը վիշապների ուրվապատկերներ էին հիշեցնում։",
-    "Թեև Տաթևը առաջնորդում էր շարքը, բայց բոլորի հայացքը հառած էր Քուչիին. նա ճարպկորեն ցատկում էր, երբեմն կանգ էր առնում՝ լսելու բնության ձայները, ապա նորից վազում առաջ։ Նա առաջինն էր արձագանքում անծանոթ ձայներին՝ ականջները սրելով, հետո կտրուկ հաչոցով քաջալերում բոլորին։"
+    "Թեև Տաթևը առաջնորդում էր շարքը, բայց բոլորի հայացքը հառած էր Քուչիին. նա ճարպկորեն ցատկում էր, երբեմն կանգ էր առնում՝ լսելու բնության ձայները, ապա նորից վազում առաջ։ Նա առաջինն էր արձագանքում անծանոթ ձայներին՝ ականջները սրելով, հետո կտրուկ հաչոցով քաջալերում բոլորին։",
+    "Երկար ու ձիգ թափառանքը հոգնեցրել էր խմբին։"
    ],
    "en": [
-    "“Let’s break branches along the way,” Levon suggested. “Maybe someone will notice.”",
     "The sounds of the unfamiliar forest were frightening. Light could not reach the ground through the lush treetops. The bent branches of thousand-year-old trees and the roots sticking out of the earth made the group’s progress very hard. Finely woven spiderwebs and the net of lianas wrapped around the trees looked like the silhouettes of dragons.",
-    "Although Tatev led the line, everyone’s eyes were fixed on Kuchi: he jumped nimbly, sometimes stopped to listen to the sounds of nature, then ran ahead again. He was the first to react to unfamiliar sounds, pricking up his ears, then cheering everyone on with a sharp bark."
+    "Although Tatev led the line, everyone’s eyes were fixed on Kuchi: he jumped nimbly, sometimes stopped to listen to the sounds of nature, then ran ahead again. He was the first to react to unfamiliar sounds, pricking up his ears, then cheering everyone on with a sharp bark.",
+    "The long, weary wandering had tired the group."
    ]
   },
   {
@@ -151,7 +153,7 @@ window.BOOK = {
    "img": "10-clearing.jpg",
    "magic": false,
    "hy": [
-    "Երկար ու ձիգ թափառանքը հոգնեցրել էր խմբին։ Վերջապես նրանք հասան մի բաց տարածքի, որտեղ ծառերի նոսր սաղարթների միջով արևի շողերը ազատ սահում էին ու տաքությամբ շոյում գետինը։",
+    "Վերջապես նրանք հասան մի բաց տարածքի, որտեղ ծառերի նոսր սաղարթների միջով արևի շողերն ազատորեն թափանցում էին ներքև ու ջերմացնում գետինը։",
     "Ջոկատը միաձայն հոգոց հանեց և, առանց մի բառ ասելու, փռվեց կանաչ գորգի վրա։",
     "Ուսապարկերը դարձան բարձիկներ. երեխաները բացեցին դրանց պարունակությունը և ճաշակեցին ճամբարում ճանապարհի համար պատրաստված թխվածքաբլիթներն ու հյութը։ Հանգստանալուց հետո շունչ քաշեցին, բայց շատ ժամանակ չունեին, և Տաթևը առաջարկեց.",
     "— Եկե՛ք ուսումնասիրենք շուրջբոլորը, հասկանանք՝ ուր պիտի գնանք։",
@@ -159,7 +161,7 @@ window.BOOK = {
     "Գիրուկը անսպասելի տեղից թռավ ու չարաճճի ձայնով ասաց.\n— Ես։ Ժամանակ առ ժամանակ եկե՛ք ձայնակցենք, — հավելեց նա։"
    ],
    "en": [
-    "The long, weary wandering had tired the group. At last they reached an open spot where the sun’s rays slid freely through the sparse treetops and warmly stroked the ground.",
+    "At last they reached an open spot where the sun’s rays streamed freely through the sparse treetops and warmed the ground.",
     "The squad sighed in unison and, without a word, sprawled out on the green carpet.",
     "The backpacks became pillows: the children opened them and tasted the cookies and juice that had been packed at camp for the road. After resting they caught their breath, but there was not much time, and Tatev suggested:",
     "“Let’s explore all around and work out where we need to go.”",
@@ -178,7 +180,8 @@ window.BOOK = {
     "Մի պահ լռություն տիրեց, հետո բոլորը տեղից ցատկեցին ու վազեցին այդ կողմը՝ թողնելով ուսապարկերը։",
     "— Ահա, մացառուտների ետևում, — հաստ ձեռքը տնկելով ցույց տվեց զառիթափի եզրը։",
     "Նրանցից ամենաանվախի համբավ ունեցողը՝ մուգ արևայրուքով Դանին, փորձեց կիսանստած իջնել, բայց բարձր խոտերն ու փշոտ թփերը անարդյունք դարձրին նրա ջանքերը։",
-    "— Ոտքը դիպչեց այս հաստ արմատին, և կորցնելով հավասարակշռությունը՝ գլորվեց ներքև, — նույն հևոցով շարունակեց Գիրուկը։"
+    "— Ոտքը դիպչեց այս հաստ արմատին, և կորցնելով հավասարակշռությունը՝ գլորվեց ներքև, — նույն հևոցով շարունակեց Գիրուկը։",
+    "— Արագ, կապե՛նք լիանաների ցողունները իրար, — ասաց Տաթևը։"
    ],
    "en": [
     "A few minutes later, those enjoying the rest stop heard a muffled sound. Kuchi leapt up and pricked his ears. From afar Giruk came running, panting and shouting:",
@@ -186,7 +189,8 @@ window.BOOK = {
     "For a moment there was silence, then everyone jumped up and ran that way, leaving their backpacks behind.",
     "“There, behind the bushes,” he said, pointing his thick hand at the edge of the slope.",
     "Deeply tanned Dani, who had the reputation of being the bravest of them all, tried to climb down half-sitting, but the tall grass and thorny bushes made his efforts useless.",
-    "“His foot caught on this thick root, he lost his balance and rolled down,” Giruk went on, still panting."
+    "“His foot caught on this thick root, he lost his balance and rolled down,” Giruk went on, still panting.",
+    "“Quick, let’s tie the liana stems together!” said Tatev."
    ]
   },
   {
@@ -195,9 +199,8 @@ window.BOOK = {
    "img": "12-ravine.jpg",
    "magic": false,
    "hy": [
-    "— Արագ, կապե՛նք լիանաների ցողունները իրար, — ասաց Տաթևը։",
     "Ստացված պարանը նետեցին ներքև։ Մի քանի անգամ փորձելուց հետո Լևոնին հաջողվեց բռնել ու կապվել։ Ընկերները մեծ դժվարությամբ դուրս քաշեցին նրան։",
-    "Լևոնը շալվարի գոտին ձգելով ուրախ փորձեց վազվզել, կարծես ոչինչ չլիներ, և դա ծիծաղ պատճառեց բոլորին։",
+    "Լևոնը ձգեց շալվարի գոտին ու փորձեց աշխույժ վազվզել, կարծես ոչինչ չէր պատահել։ Նրան նայելով՝ բոլորը ծիծաղեցին։",
     "— Մենք կարողացանք, չպետք է վախենանք, — շունչ քաշեց Տաթևը։",
     "Նա հասկացավ, որ այս կիրճը հին ժամանակներում, հավանաբար, գետ էր եղել։",
     "— Եթե գնանք այս հունի եզրով, — ասաց նա, — ավելի հեշտ կլինի և չենք մոլորվի։",
@@ -205,9 +208,8 @@ window.BOOK = {
     "Ցողուններից կապված պարանը քանդեցին, տեղավորեցին ուսապարկերում, և «Արծիվներ» ջոկատը աշխույժ դուրս եկավ ճամփա։"
    ],
    "en": [
-    "“Quick, let’s tie the liana stems together!” said Tatev.",
     "They threw the rope they had made down into the ravine. After several tries, Levon managed to grab it and tie himself on. With great difficulty his friends pulled him out.",
-    "Tightening his trouser belt, Levon cheerfully tried to run about as if nothing had happened, and that made everyone laugh.",
+    "Levon tightened his belt and tried to run about briskly, as if nothing had happened. Watching him, everyone laughed.",
     "“We did it. We mustn’t be afraid,” Tatev breathed.",
     "She realised that in ancient times this gorge had probably been a river.",
     "“If we walk along the edge of this riverbed,” she said, “it will be easier and we won’t get lost.”",
@@ -226,9 +228,7 @@ window.BOOK = {
     "Շարքի մեջտեղից հանկարծ լսվեց Կարինայի զարմացած ձայնը։ Երգի հնչյունները մի պահ լռեցին, և բոլորը շրջվեցին դեպի նրան։",
     "Կարինան ցույց էր տալիս ճանապարհի կողքի փոքրիկ ջրափոսը։ Ջրի մեջ արևամուտի կարմրավուն փայլը նման էր շարժվող լույսի, ինչը մի վայրկյան բոլորին շփոթեցրել էր։",
     "Առաջինը մոտեցավ Քուչին՝ ուրախ պոչը թափ տալով։ Շուտով երեխաները ևս հավաքվեցին ջրափոսի շուրջը։ Ջրի վրա շրջանաձև ալիքներ էին առաջանում։",
-    "Նրանք միացրեցին սմարթֆոնների լապտերները և նկատեցին, որ ջրում փոքր շերեփուկներ են սահուն լողում։ Նրանց արագ շարժումները ծիծաղ բերեցին բոլորին։",
-    "— Սա լավ նշա՛ն է, — շշնջաց Տաթևը։ — Ջուրը նշանակում է, որ ճիշտ ուղղությամբ ենք գնում։",
-    "Քուչին ուրախ վազվզում էր՝ երբեմն կանգնելով, երբեմն հետ դառնալով։"
+    "Նրանք միացրեցին սմարթֆոնների լապտերները և նկատեցին, որ ջրում փոքր շերեփուկներ են սահուն լողում։ Դրանք այնքան արագ ու զվարճալի էին պտտվում, որ բոլորը ծիծաղեցին։"
    ],
    "en": [
     "“Hey, let’s sing our song!” Tatev suggested, to keep their fighting spirit up.",
@@ -236,9 +236,7 @@ window.BOOK = {
     "Suddenly Karina’s surprised voice rang out from the middle of the line. The song fell silent for a moment, and everyone turned towards her.",
     "Karina was pointing at a little puddle beside the path. In the water, the reddish glow of the sunset looked like a moving light, which had puzzled everyone for a second.",
     "Kuchi came up first, happily wagging his tail. Soon the children also gathered around the puddle. Circular ripples were spreading over the water.",
-    "They switched on their smartphone torches and saw little tadpoles gliding smoothly in the water. Their quick movements made everyone laugh.",
-    "“That’s a good sign,” Tatev whispered. “Water means we’re going the right way.”",
-    "Kuchi ran about happily, sometimes stopping, sometimes turning back."
+    "They switched on their smartphone torches and saw little tadpoles gliding smoothly in the water. They darted about so quickly and comically that everyone laughed."
    ]
   },
   {
@@ -247,18 +245,20 @@ window.BOOK = {
    "img": "14-night.jpg",
    "magic": false,
    "hy": [
+    "— Սա լավ նշա՛ն է, — շշնջաց Տաթևը։ — Ջուրը նշանակում է, որ ճիշտ ուղղությամբ ենք գնում։",
+    "Քուչին ուրախ վազվզում էր՝ երբեմն կանգնելով, երբեմն հետ դառնալով։",
     "Մայրամուտի խաղաղ լույսը և անտառի հանդարտ դեմքը հիշեցրին, թե որքան էին բոլորը հոգնած։",
     "— Լավ կլինի այստեղ հանգստանանք, — առաջարկեց Տաթևը։",
     "«Արծիվներ» ջոկատը որոշեց գիշերել հենց այդտեղ։ Տղաները կանգնեցրին պարզ վրան և հարմար տեղավորեցին ուսապարկերը, հավաքեցին չոր փայտ՝ փոքրիկ խարույկի համար։",
-    "Զույգ-զույգ հերթապահելով դիմավորեցին լուսաբացը։ Գիշերը խաղաղ էր՝ առանց միջադեպի։",
-    "Առավոտյան երեխաները արագ կուլ տվեցին թխվածքի մնացորդները, խնայելով՝ հյութից միայն մի կում արեցին ու շարժվեցին։"
+    "Զույգ-զույգ հերթապահելով դիմավորեցին լուսաբացը։ Գիշերը խաղաղ էր՝ առանց միջադեպի։"
    ],
    "en": [
+    "“That’s a good sign,” Tatev whispered. “Water means we’re going the right way.”",
+    "Kuchi ran about happily, sometimes stopping, sometimes turning back.",
     "The peaceful light of the sunset and the calm face of the forest reminded them how tired they all were.",
     "“Let’s rest here,” Tatev suggested.",
     "The “Eagles” squad decided to spend the night right there. The boys put up a simple tent, arranged the backpacks comfortably and gathered dry wood for a small fire.",
-    "Keeping watch in pairs, they greeted the dawn. The night was peaceful, without incident.",
-    "In the morning the children quickly swallowed the last of the cookies, took just one sip of juice to save it, and moved on."
+    "Keeping watch in pairs, they greeted the dawn. The night was peaceful, without incident."
    ]
   },
   {
@@ -267,13 +267,15 @@ window.BOOK = {
    "img": "15-river-bend.jpg",
    "magic": false,
    "hy": [
-    "Անտառը սկսեց կամաց-կամաց նոսրանալ՝ ազատ արձակելով և թույլ տալով շունչ քաշել։ Հաճախ հանդիպող լճակները այլևս չէին դանդաղեցնում երթը, այլ հակառակը՝ ստիպում էին ավելի արագ քայլել։",
+    "Առավոտյան երեխաները արագ կուլ տվեցին թխվածքի մնացորդները, խնայելով՝ հյութից միայն մի կում արեցին ու շարժվեցին։",
+    "Անտառը սկսեց կամաց-կամաց նոսրանալ՝ ազատ արձակելով ճնշող մթնոլորտից և թույլ տալով շունչ քաշել։ Հաճախ հանդիպող լճակները այլևս չէին դանդաղեցնում երթը, այլ հակառակը՝ ստիպում էին ավելի արագ քայլել։",
     "Տեսարանը աստիճանաբար փոխվում էր։ Հեռվում երևաց գետի ոլորանը։ Խումբը վազեց դեպի այն։",
     "Գետը շատ ավելի լայն էր, թեև հեռվից թվում էր, թե կարելի էր ցատկելով անցնել։ Հետզհետե այն լայնանում էր՝ սնվելով բազում վտակներով։",
     "Տաթևի գլխում մտքերը խճճվել էին. «Գուցե մենք սխալ ուղղությամբ ենք գնում», «Գուցե առջևում անանցանելի ճահիճներ են», «Գուցե ծնողներս արդեն մեզ են փնտրում»։"
    ],
    "en": [
-    "Little by little the forest began to thin out, setting them free and letting them breathe. The small lakes they often came across no longer slowed the march; on the contrary, they made them walk even faster.",
+    "In the morning the children quickly swallowed the last of the cookies, took just one sip of juice to save it, and moved on.",
+    "Little by little the forest began to thin out, freeing them from its oppressive gloom and letting them breathe. The small lakes they often came across no longer slowed the march; on the contrary, they made them walk even faster.",
     "The landscape was gradually changing. In the distance a bend of a river appeared. The group ran towards it.",
     "The river was much wider than it had looked from afar, when it seemed you could jump across it. Further on it grew wider still, fed by many tributaries.",
     "Tatev’s thoughts were all tangled: “Maybe we’re going the wrong way,” “Maybe there are impassable swamps ahead,” “Maybe my parents are already looking for us.”"
@@ -285,13 +287,13 @@ window.BOOK = {
    "img": "16-hedgehog.jpg",
    "magic": false,
    "hy": [
-    "Այդ խառնաշփոթ մտքերը ընդհատեց Քուչիի համառ հաչոցը։ Նա նկատել էր թփերի մեջ ոզնու և փորձում էր հեռու քշել նրան։",
+    "Այդ խառնաշփոթ մտքերը ընդհատեց Քուչիի համառ հաչոցը։ Նա նկատել էր թփերի մեջ ոզնու ձագուկին և փորձում էր հեռու քշել նրան։",
     "Բոլորը ծիծաղեցին, բայց անմիջապես լրջացան, սթափվեցին ծանր մտքերից և նորից ընկան ճամփա։",
     "Մի քանի կիլոմետր անց նրանք հեռվում նորից տեսան ծառեր։",
     "— Կրկին անտա՞ռ։ Եթե մոլորվե՞նք, — հիասթափված շշնջաց Գիրուկը։"
    ],
    "en": [
-    "These muddled thoughts were interrupted by Kuchi’s stubborn barking. He had spotted a hedgehog in the bushes and was trying to chase it away.",
+    "These muddled thoughts were interrupted by Kuchi’s stubborn barking. He had spotted a baby hedgehog in the bushes and was trying to chase it away.",
     "Everyone laughed, but at once grew serious again, shook off their heavy thoughts and set off once more.",
     "A few kilometres later they saw trees in the distance again.",
     "“A forest again? What if we get lost?” Giruk whispered, disappointed."
@@ -323,12 +325,16 @@ window.BOOK = {
    "hy": [
     "Տաթևը առաջարկեց․\n— Յուրաքանչյուրը մեկ կում թող խմի, մնացած հյութը լցնենք ընդհանուր շշի մեջ։",
     "Շիշը շուտով դարձավ կարևոր բան։ Դատարկ շշերով և կոշիկների քուղերով նրանք պատրաստեցին փոքր փրկօղակ Քուչիի համար։",
-    "Ուսապարկերից գտան լիանաների ցողուններ ու հին պարանի կտորներ, կապեցին իրար և ստացվեց ամուր պարան։"
+    "Ուսապարկերից գտան լիանաների ցողուններ ու հին պարանի կտորներ, կապեցին իրար և ստացվեց երկար ու ամուր պարան։",
+    "Երեխաները շարժվեցին գետի այն կողմը, որտեղ հոսանքը մի փոքր ավելի թույլ էր։ Տաթևը, ապահովության համար պարանն ուսերին փաթաթած, զգուշորեն մտավ ջուրը և սկսեց լողալ դեպի մյուս ափը։",
+    "Հոսանքը փորձում էր նրան քաշել ներքև, բայց ընկերները ամուր պահել էին պարանը։"
    ],
    "en": [
     "Tatev suggested:\n“Let everyone take one sip, and we’ll pour the rest of the juice into one shared bottle.”",
     "The bottle soon became something important. Out of empty bottles and shoelaces they made a little life ring for Kuchi.",
-    "In the backpacks they found liana stems and old bits of rope, tied them together and made a strong rope."
+    "In the backpacks they found liana stems and old bits of rope, tied them together and made a long, strong rope.",
+    "The children moved to the part of the river where the current was a little weaker. For safety, Tatev wrapped the rope around her shoulders, carefully stepped into the water and began to swim to the other bank.",
+    "The current tried to drag her downstream, but her friends held the rope tight."
    ]
   },
   {
@@ -337,18 +343,20 @@ window.BOOK = {
    "img": "19-river-crossing.jpg",
    "magic": false,
    "hy": [
-    "Երեխաները շարժվեցին գետի այն կողմը, որտեղ հոսանքը մի փոքր ավելի թույլ էր։ Տաթևը, ապահովության համար պարանն ուսերին փաթաթած, զգուշորեն մտավ ջուրը և սկսեց լողալ դեպի մյուս ափը։",
-    "Հոսանքը փորձում էր նրան քաշել ներքև, բայց ընկերները ամուր պահել էին պարանը։ Երբ Տաթևը հասավ ափին, պարանը կապեց ափամերձ ծառերից մեկին։",
-    "Այդ պահին բոլորի ուշադրությունը տեղափոխվեց Քուչիի վրա։ Մնացած երեխաները լողալ արդեն գիտեին, իսկ շունը՝ ոչ։",
-    "Նրանք սրտաբաց ծիծաղով «զգեստավորեցին» նրան փրկօղակով, Դանին բռնեց պարանից, և նրանք միասին անցան ջրի վրայով՝ զգուշորեն մոտենալով ալիքներին։",
-    "Քուչին հաջողությամբ հասավ մյուս ափին։ Երեխաները ուրախությունից բուռն ծափահարում էին — նրանց փոքրիկ, բայց իրական արկածը հաջողվել էր։"
+    "Երբ Տաթևը հասավ ափին, պարանը կապեց ափամերձ ծառերից մեկին։",
+    "Այդ պահին բոլորը նայեցին Քուչիին։ Երեխաներն իրենց համար չէին անհանգստանում. բոլորն էլ լողավազան էին հաճախել և լավ լողալ գիտեին։ Բայց Քուչին լողավազանում երբեք չէր եղել։",
+    "— Իսկ Քուչի՞ն, — մտահոգվեց Էլենը։ — Նրան ոչ ոք լողալ չի սովորեցրել։",
+    "Քուչին թաթը զգուշորեն դիպցրեց սառը ջրին ու իսկույն հետ քաշեց։",
+    "— Մի՛ վախեցիր, Քուչի, մենք քեզ հետ ենք, — ասաց Դանին՝ շոյելով նրա գլուխը։ — Այսօր քո առաջին լողի դասն է։",
+    "Նրանք սրտաբաց ծիծաղով «զգեստավորեցին» նրան փրկօղակով, Դանին բռնեց պարանից, և նրանք միասին անցան ջրի վրայով՝ զգուշորեն մոտենալով ալիքներին։"
    ],
    "en": [
-    "The children moved to the part of the river where the current was a little weaker. For safety, Tatev wrapped the rope around her shoulders, carefully stepped into the water and began to swim to the other bank.",
-    "The current tried to drag her downstream, but her friends held the rope tight. When Tatev reached the bank, she tied the rope to one of the trees on the shore.",
-    "At that moment everyone’s attention turned to Kuchi. The children all knew how to swim, but the dog did not.",
-    "Laughing heartily, they “dressed” him in the life ring, Dani held on to the rope, and together they crossed the water, carefully meeting the waves.",
-    "Kuchi safely reached the other bank. The children clapped wildly with joy — their small but real adventure had succeeded."
+    "When Tatev reached the bank, she tied the rope to one of the trees on the shore.",
+    "At that moment everyone looked at Kuchi. The children were not worried about themselves: they had all gone to a swimming pool and could swim well. But Kuchi had never been to a swimming pool.",
+    "“What about Kuchi?” Elen worried. “Nobody has ever taught him to swim.”",
+    "Kuchi carefully touched the cold water with his paw and pulled it back at once.",
+    "“Don’t be afraid, Kuchi, we’re with you,” said Dani, stroking his head. “Today is your first swimming lesson.”",
+    "Laughing heartily, they “dressed” him in the life ring, Dani held on to the rope, and together they crossed the water, carefully meeting the waves."
    ]
   },
   {
@@ -357,12 +365,14 @@ window.BOOK = {
    "img": "20-rest-after-river.jpg",
    "magic": false,
    "hy": [
+    "Քուչին հաջողությամբ հասավ մյուս ափին։ Երեխաները ուրախությունից բուռն ծափահարում էին — նրանց փոքրիկ, բայց իրական արկածը հաջողվել էր։",
     "Վերջապես բոլորը անխոչընդոտ անցան գետը։ Քուչին հպարտ վազում էր առաջ։ Նա առանց կանգ առնելու շրջանցում էր փոքր ճահիճները, ցատկում նեղ առվակների վրայով, իսկ հետո խաղալով գլորվեց փափուկ խոտի վրա։",
     "Չգիտես որտեղից, բոլորի վրա տարածվեց թեթև ու վարակիչ ուրախություն։ Երեխաներն էլ առիթը բաց չթողեցին — փռվեցին կանաչ խոտին և մի պահ պարզապես հանգստացան՝ վայելելով պայծառ օրը։",
     "Քիչ անց ջոկատը ուղիղ ճանապարհով գնաց դեպի խոստումնալից բարձունքը, հույս տածելով այնտեղից տեսնել մարդկության հետքեր։",
     "Նրանք անցան մի քանի բացատների միջով և ապա մտան եղևնուտի մեջ։"
    ],
    "en": [
+    "Kuchi safely reached the other bank. The children clapped wildly with joy — their small but real adventure had succeeded.",
     "At last everyone crossed the river without trouble. Kuchi ran proudly ahead. Without stopping he skirted the little swamps, jumped over narrow streams, and then rolled playfully in the soft grass.",
     "Out of nowhere, a light and catching joy spread over everyone. The children did not miss the chance either — they stretched out on the green grass and for a while simply rested, enjoying the bright day.",
     "A little later the squad headed straight for the promising height, hoping to see some trace of people from there.",

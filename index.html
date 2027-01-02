@@ -48,7 +48,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   width:min(calc(100vw - 64px), calc((100vh - var(--bar) - 96px) * 2.08));
   aspect-ratio:2.08/1;
   perspective:2600px; container-type:size;
-  --fs:calc(max(2.85cqh, 15px) * var(--scale));
+  --fs:calc(max(3.1cqh, 16px) * var(--scale));
   filter:drop-shadow(0 30px 40px #0009);
 }
 .book::before{ /* page block thickness */
@@ -93,9 +93,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pnum{position:absolute;bottom:3.2%;left:0;right:0;text-align:center;font:600 calc(1.6cqh) var(--serif);
   color:var(--muted);letter-spacing:.15em}
 /* ---------- text page ---------- */
-.text{position:absolute;inset:0;padding:7% 9% 13% 10%;overflow:auto;display:flex;scrollbar-width:thin}
+.text{position:absolute;inset:0;padding:5% 7% 9% 8%;overflow:auto;display:flex;scrollbar-width:thin}
 .text .inner{margin:auto 0;width:100%}
-.text p{font-family:var(--serif);font-size:calc(var(--fs) * var(--fit,1));line-height:1.62;margin:0 0 .7em;
+.text p{font-family:var(--serif);font-size:calc(var(--fs) * var(--fit,1));line-height:var(--lh,1.62);margin:0 0 var(--gap,.7em);
   text-align:left;text-wrap:pretty}
 .text p:last-child{margin-bottom:0}
 .text .drop::first-letter{float:left;font-weight:800;font-size:3.4em;line-height:.86;margin:.06em .1em 0 0;color:var(--green)}
@@ -226,11 +226,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 const B = window.BOOK;
 const AUTHOR = 'Գրիգորյաններ և Co.';
 const UI = {
-  hy:{overview:'Բովանդակություն', cover:'Շապիկ', ded:'Նվիրում', end:'Վերջ', page:'Էջ', of:'/',
+  hy:{overview:'Բովանդակություն', cover:'Շապիկ', ded:'Տաթև Բարսամյանին', end:'Վերջ', page:'Էջ', of:'/',
       start:'Սկսել ընթերցանությունը', hint:'Թերթեք սլաքներով կամ մատի սահեցումով',
       dedication:'Բոլոր երեխաներին, ովքեր հավատում են կախարդանքին։<br>Երբեմն այն թաքնված է մի սովորական մատիտի մեջ։',
       again:'Կարդալ կրկին'},
-  en:{overview:'Contents', cover:'Cover', ded:'Dedication', end:'The End', page:'Page', of:'/',
+  en:{overview:'Contents', cover:'Cover', ded:'To Tatev Barsamyan', end:'The End', page:'Page', of:'/',
       start:'Start reading', hint:'Turn pages with the arrow keys or by swiping',
       dedication:'To all children who believe in magic.<br>Sometimes it hides in an ordinary pencil.',
       again:'Read again'}
@@ -319,11 +319,15 @@ function after(){
   preload(S.cur+1); preload(S.cur-1); preload(S.cur+2);
   if (isMagic(S.cur) && S.cur>0) setTimeout(()=>burst(slotL.querySelector('.magic')||slotL, 90), 120);
 }
+/* Long pages: first tighten the line spacing a little, and only then reduce the font. */
 function fit(root){
-  if (!wideMQ.matches) return;
   root.querySelectorAll('.text').forEach(el => {
-    let f = 1; el.style.setProperty('--fit', f);
-    while (el.scrollHeight > el.clientHeight + 1 && f > 0.75){ f -= 0.03; el.style.setProperty('--fit', f.toFixed(2)); }
+    const set = (f, lh, gap) => { el.style.setProperty('--fit', f.toFixed(2)); el.style.setProperty('--lh', lh); el.style.setProperty('--gap', gap + 'em'); };
+    const over = () => el.scrollHeight > el.clientHeight + 1;
+    ['--fit','--lh','--gap'].forEach(v => el.style.removeProperty(v));
+    if (!wideMQ.matches || !over()) return;
+    for (const [lh, gap] of [[1.56,.6],[1.5,.5],[1.45,.4]]){ set(1, lh, gap); if (!over()) return; }
+    for (let f = .98; f > .75 && over(); f -= .02) set(f, 1.45, .4);
   });
 }
 let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(()=>fit(book), 120); });
@@ -445,6 +449,7 @@ document.addEventListener('pointermove', e => { if(reduce) return; const m=e.tar
 const hm = location.hash.match(/^#(\d+)$/);
 S.cur = Math.max(0, Math.min(N-1, hm ? +hm[1] : store.get('page',0)));
 applyChrome(); render(S.cur); after();
+document.fonts?.ready.then(()=>fit(book));
 if (S.cur===0) setTimeout(()=>burst(slotR.querySelector('.cover-title'),70), 500);
 })();
 </script>
